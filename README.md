@@ -1,18 +1,27 @@
 # Hi 👋, I'm Satish Reddi
 
-\<h3 align="center">Python Backend Engineer | FastAPI | Machine Learning | AI/ML\</h3>
 
-\<p align="center">
-&#x20; Building scalable backend systems, high-performance REST APIs and intelligent applications.
-\</p>
+<h3 align="center">Python Backend Engineer | FastAPI | Machine Learning | AI/ML</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://linkedin.com/in/reddisatish07](https://linkedin.com/in/reddisatish07)">\<img src="[https://img.shields.io/badge/LinkedIn-reddisatish07-0077B5?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-reddisatish07-0077B5?style=flat\&logo=linkedin)"/>\</a>
-&#x20; \<a href="mailto\:reddisatish575\@gmail.com">\<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=flat\&logo=gmail\&logoColor=white)"/>\</a>
-&#x20; \<a href="[https://leetcode.com/u/reddisatish07](https://leetcode.com/u/reddisatish07)">\<img src="[https://img.shields.io/badge/LeetCode-reddisatish07-FFA116?style=flat&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-reddisatish07-FFA116?style=flat\&logo=leetcode\&logoColor=white)"/>\</a>
-&#x20; \<a href="[https://drive.google.com/file/d/1t0K6pLktxFOYuOiTE4cO2AUR1b2U94uw/view](https://drive.google.com/file/d/1t0K6pLktxFOYuOiTE4cO2AUR1b2U94uw/view)">\<img src="[https://img.shields.io/badge/Resume-View%20Here-4CAF50?style=flat&logo=googledrive&logoColor=white](https://img.shields.io/badge/Resume-View%20Here-4CAF50?style=flat\&logo=googledrive\&logoColor=white)"/>\</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=reddisatish575&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=reddisatish575\&label=Profile%20Views\&color=0e75b6\&style=flat)"/>
-\</p>
+<p align="center">
+  Building scalable backend systems, high-performance REST APIs and intelligent applications.
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/reddisatish07">
+    <img src="https://img.shields.io/badge/LinkedIn-reddisatish07-0077B5?style=flat&logo=linkedin"/>
+  </a>
+  <a href="mailto:reddisatish575@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/reddisatish07">
+    <img src="https://img.shields.io/badge/LeetCode-reddisatish07-FFA116?style=flat&logo=leetcode&logoColor=white"/>
+  </a>
+  <a href="https://drive.google.com/file/d/1t0K6pLktxFOYuOiTE4cO2AUR1b2U94uw/view">
+    <img src="https://img.shields.io/badge/Resume-View%20Here-4CAF50?style=flat&logo=googledrive&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=reddisatish575&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
 
 ---
 
