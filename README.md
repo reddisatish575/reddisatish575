@@ -1,62 +1,184 @@
-<h1 align="center">Hi 👋, I'm Satish Reddi</h1>
-<h3 align="center">Full Stack Developer · Angular + Java Spring Boot + Python FastAPI · 2+ Years in Production</h3>
+# Hi 👋, I'm Satish Reddi
 
-<p align="center">
-  <a href="https://linkedin.com/in/reddisatish07"><img src="https://img.shields.io/badge/LinkedIn-reddisatish07-0077B5?style=flat&logo=linkedin"/></a>
-  <a href="mailto:reddisatish575@gmail.com"><img src="https://img.shields.io/badge/Gmail-reddisatish575-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/reddisatish07"><img src="https://img.shields.io/badge/LeetCode-reddisatish07-FFA116?style=flat&logo=leetcode&logoColor=white"/></a>
-  <a href="https://drive.google.com/file/d/1t0K6pLktxFOYuOiTE4cO2AUR1b2U94uw/view"><img src="https://img.shields.io/badge/Resume-View%20Here-4CAF50?style=flat&logo=googledrive&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=reddisatish575&label=Profile%20Views&color=0e75b6&style=flat"/>
-</p>
+\<h3 align="center">Python Backend Engineer | FastAPI | Machine Learning | AI/ML\</h3>
+
+\<p align="center">
+&#x20; Building scalable backend systems, high-performance REST APIs and intelligent applications.
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://linkedin.com/in/reddisatish07](https://linkedin.com/in/reddisatish07)">\<img src="[https://img.shields.io/badge/LinkedIn-reddisatish07-0077B5?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-reddisatish07-0077B5?style=flat\&logo=linkedin)"/>\</a>
+&#x20; \<a href="mailto\:reddisatish575\@gmail.com">\<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=flat\&logo=gmail\&logoColor=white)"/>\</a>
+&#x20; \<a href="[https://leetcode.com/u/reddisatish07](https://leetcode.com/u/reddisatish07)">\<img src="[https://img.shields.io/badge/LeetCode-reddisatish07-FFA116?style=flat&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-reddisatish07-FFA116?style=flat\&logo=leetcode\&logoColor=white)"/>\</a>
+&#x20; \<a href="[https://drive.google.com/file/d/1t0K6pLktxFOYuOiTE4cO2AUR1b2U94uw/view](https://drive.google.com/file/d/1t0K6pLktxFOYuOiTE4cO2AUR1b2U94uw/view)">\<img src="[https://img.shields.io/badge/Resume-View%20Here-4CAF50?style=flat&logo=googledrive&logoColor=white](https://img.shields.io/badge/Resume-View%20Here-4CAF50?style=flat\&logo=googledrive\&logoColor=white)"/>\</a>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=reddisatish575&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=reddisatish575\&label=Profile%20Views\&color=0e75b6\&style=flat)"/>
+\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🏢 Software Engineer at **Vassar Labs**, building production-grade government platforms — **APAIMS 2.0, TNWRIMS, TNSWIP**
-- ⚡ Improved app performance by **up to 36%** via Angular migrations (v7/v8 → v14) with lazy-loaded modules and optimized change detection
-- 🌾 Built **Aadhaar-based login & verification** services for farmers, with RSA-encrypted session storage
-- 🧩 Engineered reusable Angular components and directives used platform-wide across state-level platforms
-- 🗺️ Delivered GIS-driven dashboards (Leaflet) for water resource and agriculture data — flood/drought forecasting, crop and irrigation analytics
-- ⚙️ Work across the full stack — Angular/RxJS frontends, Spring Boot & FastAPI backends, Docker/Nginx/Redis in production
-- 🌱 Currently exploring **System Design** and **Cloud (AWS)**
-- 💼 **Open to Full Stack / Software Engineer roles** — product companies & startups
-- 📫 Reach me at **reddisatish575@gmail.com**
+- 💼 Software Development Engineer at **Vassar Labs**, developing production-grade backend applications and enterprise platforms.
+- 🐍 Backend engineer specializing in **Python, FastAPI, REST API development and asynchronous programming**.
+- ⚡ Experienced in designing scalable backend services, database schemas, API integrations and application architectures.
+- 🗄️ Hands-on experience with PostgreSQL, MySQL, MongoDB, Cassandra and Redis.
+- 🚀 Built backend services for government platforms including APAIMS 2.0, TNWRIMS and TNSWIP.
+- 🌾 Contributed to hydrological modelling using the **Variable Infiltration Capacity (VIC) model** for water-resource analysis.
+- 🔐 Implemented authentication, RSA-encrypted session storage, caching and multi-level authorization workflows.
+- 🐳 Experienced in Docker, Nginx, Linux, Git and deployment automation.
+- 🤖 Interested in Machine Learning, Deep Learning, AI applications and intelligent backend systems.
+- 📚 Currently strengthening my knowledge of Machine Learning, Mathematics, Data Structures & Algorithms and System Design.
+- 💼 Open to **Python Backend Engineer, FastAPI Developer and Machine Learning Engineer opportunities**.
+
+📫 Reach me at: [**reddisatish575@gmail.com**](mailto\:reddisatish575@gmail.com)
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-**Frontend**
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![PrimeNG](https://img.shields.io/badge/PrimeNG-0EA5E9?style=flat)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+### Backend Development
 
-**Backend**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 
-**Databases**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
-**DevOps & Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
-**GIS & Mapping**
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white)
-![GeoServer](https://img.shields.io/badge/GeoServer-3E7C59?style=flat)
+\
+
+
+- REST API Development
+- Asynchronous Programming
+- Authentication & Authorization
+- JWT Authentication
+- SQLAlchemy
+- API Integration
+- Backend Architecture
+
+### Machine Learning & AI
+
+
+
+- Machine Learning Fundamentals
+- Supervised Learning
+- Unsupervised Learning
+- Regression & Classification
+- Model Evaluation
+- Feature Engineering
+- Mathematics for Machine Learning
+- AI/ML Applications
+
+### Databases & Caching
+
+
+
+
+\
+
+
+### DevOps & Tools
+
+
+
+
+\
+
+
+### Frontend Development
+
+
+\
+
+
+---
+
+## 💼 Professional Experience
+
+### Software Development Engineer | Vassar Labs
+
+**July 2024 – Present**
+
+- Developed backend services and REST APIs using Python (FastAPI) and Java (Spring Boot) for large-scale government platforms.
+- Contributed to APAIMS 2.0, TNWRIMS and TNSWIP applications covering agriculture, disaster relief and water-resource management.
+- Designed and maintained PostgreSQL schemas, complex queries and MIS data tables.
+- Implemented Aadhaar-based farmer authentication and RSA-encrypted session storage.
+- Developed multi-level approval workflows for crop-loss disaster relief claims.
+- Implemented Redis caching to reduce database load and improve backend performance.
+- Containerized services using Docker, configured Nginx and automated deployment and backup operations using shell scripting.
+- Collaborated with frontend and backend teams to deliver production-ready applications.
+
+**Technologies:** Python, FastAPI, Java, Spring Boot, PostgreSQL, Redis, Docker, Nginx, REST APIs, Linux.
+
+### Software Development Engineer Intern | Vassar Labs
+
+**December 2023 – June 2024**
+
+- Worked on the Tamil Nadu Water Resources Information and Management System (TNWRIMS).
+- Implemented the Variable Infiltration Capacity (VIC) hydrological model using Python for water-resource analysis.
+- Developed FastAPI REST endpoints for runoff estimation, water availability and water conservation metrics.
+- Worked on hydrological data processing and backend API development.
+- Developed reusable date utilities and supported production application modules.
+
+**Technologies:** Python, FastAPI, PostgreSQL, REST APIs, Hydrological Modelling, Git.
+
+---
+
+## 🚀 Key Projects
+
+### 1. FastShip – Shipment Management Backend
+
+A backend application for managing shipments, delivery partners and shipment lifecycle tracking.
+
+- Designed REST APIs using FastAPI and Python.
+- Implemented authentication and role-based access for sellers and delivery partners.
+- Designed shipment management and shipment-event tracking workflows.
+- Integrated SQLModel, SQLAlchemy and PostgreSQL for database operations.
+- Implemented Redis integration and JWT-based authentication.
+
+**Tech Stack:** Python, FastAPI, SQLAlchemy, SQLModel, PostgreSQL, Redis, JWT, Docker.
+
+### 2. APAIMS 2.0 – Agriculture Information Management System
+
+- Developed backend APIs supporting agriculture monitoring, farmer services and fertilizer distribution.
+- Contributed to crop-loss disaster relief workflows with a four-level approval hierarchy.
+- Worked on PostgreSQL data models and MIS dashboards.
+- Contributed to services supporting 15+ lakh farmers.
+
+**Tech Stack:** Python, FastAPI, Java, Spring Boot, PostgreSQL, Cassandra, Angular.
+
+### 3. TNWRIMS – Tamil Nadu Water Resources Information and Management System
+
+- Worked on hydrological modelling and water-resource analysis using Python.
+- Implemented the VIC hydrological model.
+- Developed APIs for runoff estimation, water availability and water conservation metrics.
+- Contributed to a platform covering 127 reservoirs and 92,000+ irrigation tanks.
+
+**Tech Stack:** Python, FastAPI, PostgreSQL, Angular, GIS.
+
+---
+
+## 🎓 Certifications
+
+- **Machine Learning Specialization** – Coursera
+- **AI-ML Virtual Internship** – AICTE EduSkills
+- Python Data Structures – Coursera
+- Programming for Everybody (Getting Started with Python) – Coursera
+- Ultimate Guide to FastAPI and Backend Development Specialization
+- Java Programming: Solving Problems with Software – Coursera
+- DevOps Prerequisite Course
+
+---
+
+## 📚 Currently Learning
+
+- Advanced FastAPI and Production Backend Architecture
+- Machine Learning Algorithms and Mathematical Foundations
+- Deep Learning and Neural Networks
+- LLM Applications and Retrieval-Augmented Generation (RAG)
+- System Design and Distributed Systems
+- Data Structures & Algorithms
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="left">   \<a href="[https://linkedin.com/in/reddisatish07](https://linkedin.com/in/reddisatish07)">LinkedIn\</a> |   \<a href="[https://github.com/reddisatish575](https://github.com/reddisatish575)">GitHub\</a> |   \<a href="[https://leetcode.com/u/reddisatish07](https://leetcode.com/u/reddisatish07)">LeetCode\</a> |   \<a href="mailto\:reddisatish575\@gmail.com">Email\</a> \</p>
+
+⭐ Feel free to explore my repositories and connect with me!
