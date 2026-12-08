@@ -43,57 +43,51 @@
 
 ---
 
-## 🛠️ Technical Skills
 
-### Backend Development
+<h2>🛠️ Technical Skills</h2>
 
+<h3>Backend Development</h3>
 
-
-
-\
-
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
 
 - REST API Development
 - Asynchronous Programming
-- Authentication & Authorization
+- SQLAlchemy & SQLModel
 - JWT Authentication
-- SQLAlchemy
+- Authentication & Authorization
 - API Integration
 - Backend Architecture
 
-### Machine Learning & AI
+<h3>Databases & Caching</h3>
 
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cassandra-1287B1?style=flat&logo=apachecassandra&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
 
+<h3>DevOps & Tools</h3>
 
-- Machine Learning Fundamentals
-- Supervised Learning
-- Unsupervised Learning
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white"/>
+
+<h3>Machine Learning & AI</h3>
+
+- Supervised & Unsupervised Learning
 - Regression & Classification
-- Model Evaluation
 - Feature Engineering
+- Model Evaluation
 - Mathematics for Machine Learning
 - AI/ML Applications
-
-### Databases & Caching
-
-
-
-
-\
-
-
-### DevOps & Tools
-
-
-
-
-\
-
-
-### Frontend Development
-
-
-\
 
 
 ---
@@ -186,8 +180,25 @@ A backend application for managing shipments, delivery partners and shipment lif
 
 ---
 
-## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://linkedin.com/in/reddisatish07](https://linkedin.com/in/reddisatish07)">LinkedIn\</a> |   \<a href="[https://github.com/reddisatish575](https://github.com/reddisatish575)">GitHub\</a> |   \<a href="[https://leetcode.com/u/reddisatish07](https://leetcode.com/u/reddisatish07)">LeetCode\</a> |   \<a href="mailto\:reddisatish575\@gmail.com">Email\</a> \</p>
+<h2>🤝 Connect With Me</h2>
 
-⭐ Feel free to explore my repositories and connect with me!
+<p align="center">
+  <a href="https://linkedin.com/in/reddisatish07">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:reddisatish575@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/reddisatish575">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/reddisatish07">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Feel free to explore my repositories and connect with me!
+</p>
+
